@@ -1,0 +1,59 @@
+{
+  "_readme": "LAWD_CD = first 5 digits of the 법정동코드 (legal-dong code) that MOLIT's 아파트매매 실거래가 API expects. The 'seoul_gu' block below is verified against the official 법정동코드 registry (code.go.kr / data.go.kr) as of Aug 2026. The 'gyeonggi_incheon' block is a starter list for satellite cities commonly in range for a first-time buyer; two entries (성남 분당구, 하남시) are confirmed against real listings data, the rest are widely-cited standard codes but you should double-check any you rely on at https://www.code.go.kr/stdcode/regCodeL.do before trusting them for money decisions. Add/remove districts freely -- the pipeline just loops over whatever is in 'tracked'.",
+
+  "seoul_gu": {
+    "종로구": "11110",
+    "중구": "11140",
+    "용산구": "11170",
+    "성동구": "11200",
+    "광진구": "11215",
+    "동대문구": "11230",
+    "중랑구": "11260",
+    "성북구": "11290",
+    "강북구": "11305",
+    "도봉구": "11320",
+    "노원구": "11350",
+    "은평구": "11380",
+    "서대문구": "11410",
+    "마포구": "11440",
+    "양천구": "11470",
+    "강서구": "11500",
+    "구로구": "11530",
+    "금천구": "11545",
+    "영등포구": "11560",
+    "동작구": "11590",
+    "관악구": "11620",
+    "서초구": "11650",
+    "강남구": "11680",
+    "송파구": "11710",
+    "강동구": "11740"
+  },
+
+  "gyeonggi_incheon": {
+    "_verify_before_relying_on_these": true,
+    "성남시 분당구": "41135",
+    "하남시": "41450",
+    "남양주시": "41360",
+    "고양시 덕양구": "41281",
+    "고양시 일산동구": "41285",
+    "고양시 일산서구": "41287",
+    "김포시": "41570",
+    "의정부시": "41150",
+    "수원시 영통구": "41117",
+    "화성시": "41590",
+    "인천 연수구": "28185",
+    "인천 서구": "28260"
+  },
+
+  "tracked": [
+    "종로구", "중구", "용산구", "성동구", "광진구", "동대문구", "중랑구",
+    "성북구", "강북구", "도봉구", "노원구", "은평구", "서대문구", "마포구",
+    "양천구", "강서구", "구로구", "금천구", "영등포구", "동작구", "관악구",
+    "서초구", "강남구", "송파구", "강동구",
+    "성남시 분당구", "하남시", "남양주시", "고양시 덕양구", "고양시 일산동구",
+    "고양시 일산서구", "김포시", "의정부시", "수원시 영통구", "화성시",
+    "인천 연수구", "인천 서구"
+  ],
+
+  "lookback_months": 60
+}
